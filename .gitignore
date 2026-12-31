@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+backend/data/*.db
+*.log
+.DS_Store
+frontend/test-results/
+frontend/playwright-report/
