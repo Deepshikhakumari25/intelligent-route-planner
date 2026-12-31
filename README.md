@@ -133,6 +133,22 @@ curl -X POST http://localhost:8000/route/recalculate -H 'Content-Type: applicati
 
 Full endpoint reference: `docs/API_DOCUMENTATION.md`.
 
+## Screenshots
+
+Real captures of the running application (backend + frontend live):
+
+- `docs/screenshots/01-dashboard.png` — main dashboard + road network
+- `docs/screenshots/02-network.png` — full network overview
+- `docs/screenshots/03-fastest-route.png` — fastest route result
+- `docs/screenshots/04-alternatives.png` — alternative route comparison
+- `docs/screenshots/05-congestion-recalc.png` — simulated congestion + recalculation
+- `docs/screenshots/06-edge-selected.png` — road selected for closure
+- `docs/screenshots/07-road-closed.png` — road closed
+- `docs/screenshots/08-road-reopened.png` — road reopened
+
+Regenerate with `node frontend/scripts/capture_screenshots.js` (servers
+must be running). Social cards live in `docs/social/`.
+
 ## Testing
 
 ```bash
