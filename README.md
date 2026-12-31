@@ -138,11 +138,9 @@ Full endpoint reference: `docs/API_DOCUMENTATION.md`.
 Real captures of the running application (FastAPI backend + React
 frontend live, synthetic city data, simulated traffic):
 
-### Dashboard & network
+### Dashboard
 
 ![Dashboard](docs/screenshots/01_dashboard.png)
-
-![Full road network](docs/screenshots/02_network.png)
 
 ### Routing
 
@@ -154,12 +152,8 @@ frontend live, synthetic city data, simulated traffic):
 
 ![Traffic congestion + recalculation](docs/screenshots/05_congestion.png)
 
-![Road selected for closure](docs/screenshots/06_road_selected.png)
-
-![Road closed](docs/screenshots/07_road_closed.png)
-
-![Road reopened](docs/screenshots/08_road_reopened.png)
-
+All 8 screenshots (including the full network view and road
+close/reopen sequence) are in [`docs/screenshots/`](docs/screenshots/).
 Regenerate with `node frontend/scripts/capture_screenshots.js`
 (both servers must be running).
 
@@ -169,22 +163,19 @@ Marketing cards generated from real project data
 (`scripts/generate_social_images.py`). All figures shown are measured or
 verified — no fabricated metrics.
 
-### LinkedIn (1200×1500)
+- LinkedIn cards (1200×1500): [linkedin-1](docs/social/linkedin-1.png) ·
+  [linkedin-2](docs/social/linkedin-2.png) ·
+  [linkedin-3](docs/social/linkedin-3.png) ·
+  [linkedin-4](docs/social/linkedin-4.png) ·
+  [linkedin-5](docs/social/linkedin-5.png)
+- Instagram cards (1080×1350): [instagram-1](docs/social/instagram-1.png) ·
+  [instagram-2](docs/social/instagram-2.png) ·
+  [instagram-3](docs/social/instagram-3.png) ·
+  [instagram-4](docs/social/instagram-4.png) ·
+  [instagram-5](docs/social/instagram-5.png) ·
+  [instagram-6](docs/social/instagram-6.png)
 
-![LinkedIn 1 — project overview](docs/social/linkedin-1.png)
-![LinkedIn 2 — algorithms](docs/social/linkedin-2.png)
-![LinkedIn 3 — dynamic routing](docs/social/linkedin-3.png)
-![LinkedIn 4 — benchmarks](docs/social/linkedin-4.png)
-![LinkedIn 5 — architecture & honesty](docs/social/linkedin-5.png)
-
-### Instagram (1080×1350)
-
-![Instagram 1 — hero](docs/social/instagram-1.png)
-![Instagram 2 — routing objectives](docs/social/instagram-2.png)
-![Instagram 3 — algorithm deep-dive](docs/social/instagram-3.png)
-![Instagram 4 — dynamic routing](docs/social/instagram-4.png)
-![Instagram 5 — benchmarks](docs/social/instagram-5.png)
-![Instagram 6 — quality & roadmap](docs/social/instagram-6.png)
+All assets are in [`docs/social/`](docs/social/).
 
 > **Scope note:** the road network is synthetic and all traffic is
 > simulated. Eco-friendly routing is an estimated proxy, not measured
