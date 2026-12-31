@@ -157,25 +157,31 @@ close/reopen sequence) are in [`docs/screenshots/`](docs/screenshots/).
 Regenerate with `node frontend/scripts/capture_screenshots.js`
 (both servers must be running).
 
-## Portfolio Assets
+## LinkedIn Portfolio Assets
 
-Marketing cards generated from real project data
-(`scripts/generate_social_images.py`). All figures shown are measured or
-verified — no fabricated metrics.
+Design cards (1200×1500) and real dashboard screenshots curated for
+LinkedIn project presentation:
 
-- LinkedIn cards (1200×1500): [linkedin-1](docs/social/linkedin-1.png) ·
-  [linkedin-2](docs/social/linkedin-2.png) ·
-  [linkedin-3](docs/social/linkedin-3.png) ·
-  [linkedin-4](docs/social/linkedin-4.png) ·
-  [linkedin-5](docs/social/linkedin-5.png)
-- Instagram cards (1080×1350): [instagram-1](docs/social/instagram-1.png) ·
-  [instagram-2](docs/social/instagram-2.png) ·
-  [instagram-3](docs/social/instagram-3.png) ·
-  [instagram-4](docs/social/instagram-4.png) ·
-  [instagram-5](docs/social/instagram-5.png) ·
-  [instagram-6](docs/social/instagram-6.png)
+- Designs: [`docs/social/linkedin/designs/`](docs/social/linkedin/designs/)
+  (5 PNGs)
+- Dashboard screenshots:
+  [`docs/social/linkedin/dashboard_screenshots/`](docs/social/linkedin/dashboard_screenshots/)
+  (9 PNGs — dashboard, network, fastest route, alternatives, congestion
+  recalculation, road closure/reopen, reroute after closure)
 
-All assets are in [`docs/social/`](docs/social/).
+## Instagram Portfolio Assets
+
+Carousel cards (1080×1350) and real dashboard screenshots for Instagram:
+
+- Designs: [`docs/social/instagram/designs/`](docs/social/instagram/designs/)
+  (6 PNGs)
+- Dashboard screenshots:
+  [`docs/social/instagram/dashboard_screenshots/`](docs/social/instagram/dashboard_screenshots/)
+  (9 PNGs — same verified application captures)
+
+All assets are under [`docs/social/`](docs/social/); see
+[`docs/social/SOCIAL_ASSETS_INDEX.md`](docs/social/SOCIAL_ASSETS_INDEX.md)
+for the full categorized listing.
 
 > **Scope note:** the road network is synthetic and all traffic is
 > simulated. Eco-friendly routing is an estimated proxy, not measured
