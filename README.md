@@ -133,21 +133,63 @@ curl -X POST http://localhost:8000/route/recalculate -H 'Content-Type: applicati
 
 Full endpoint reference: `docs/API_DOCUMENTATION.md`.
 
-## Screenshots
+## Application Screenshots
 
-Real captures of the running application (backend + frontend live):
+Real captures of the running application (FastAPI backend + React
+frontend live, synthetic city data, simulated traffic):
 
-- `docs/screenshots/01-dashboard.png` — main dashboard + road network
-- `docs/screenshots/02-network.png` — full network overview
-- `docs/screenshots/03-fastest-route.png` — fastest route result
-- `docs/screenshots/04-alternatives.png` — alternative route comparison
-- `docs/screenshots/05-congestion-recalc.png` — simulated congestion + recalculation
-- `docs/screenshots/06-edge-selected.png` — road selected for closure
-- `docs/screenshots/07-road-closed.png` — road closed
-- `docs/screenshots/08-road-reopened.png` — road reopened
+### Dashboard & network
 
-Regenerate with `node frontend/scripts/capture_screenshots.js` (servers
-must be running). Social cards live in `docs/social/`.
+![Dashboard](docs/screenshots/01_dashboard.png)
+
+![Full road network](docs/screenshots/02_network.png)
+
+### Routing
+
+![Fastest route](docs/screenshots/03_fastest_route.png)
+
+![Alternative routes comparison](docs/screenshots/04_alternatives.png)
+
+### Dynamic routing
+
+![Traffic congestion + recalculation](docs/screenshots/05_congestion.png)
+
+![Road selected for closure](docs/screenshots/06_road_selected.png)
+
+![Road closed](docs/screenshots/07_road_closed.png)
+
+![Road reopened](docs/screenshots/08_road_reopened.png)
+
+Regenerate with `node frontend/scripts/capture_screenshots.js`
+(both servers must be running).
+
+## Portfolio Assets
+
+Marketing cards generated from real project data
+(`scripts/generate_social_images.py`). All figures shown are measured or
+verified — no fabricated metrics.
+
+### LinkedIn (1200×1500)
+
+![LinkedIn 1 — project overview](docs/social/linkedin-1.png)
+![LinkedIn 2 — algorithms](docs/social/linkedin-2.png)
+![LinkedIn 3 — dynamic routing](docs/social/linkedin-3.png)
+![LinkedIn 4 — benchmarks](docs/social/linkedin-4.png)
+![LinkedIn 5 — architecture & honesty](docs/social/linkedin-5.png)
+
+### Instagram (1080×1350)
+
+![Instagram 1 — hero](docs/social/instagram-1.png)
+![Instagram 2 — routing objectives](docs/social/instagram-2.png)
+![Instagram 3 — algorithm deep-dive](docs/social/instagram-3.png)
+![Instagram 4 — dynamic routing](docs/social/instagram-4.png)
+![Instagram 5 — benchmarks](docs/social/instagram-5.png)
+![Instagram 6 — quality & roadmap](docs/social/instagram-6.png)
+
+> **Scope note:** the road network is synthetic and all traffic is
+> simulated. Eco-friendly routing is an estimated proxy, not measured
+> emissions. OSM import, live traffic, EV battery routing, and multimodal
+> transit are planned future work — see `docs/ROADMAP.md`.
 
 ## Testing
 

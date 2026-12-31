@@ -24,12 +24,12 @@ await page.waitForSelector('.leaflet-container', { timeout: 20000 })
 await page.waitForTimeout(2500) // tiles + fitBounds animation
 
 // 1. Main dashboard (network overview)
-await shot(page, '01-dashboard.png')
+await shot(page, '01_dashboard.png')
 
 // 2. Full road network — zoom out to see everything
 await page.evaluate(() => window.__irpMap?.zoomOut())
 await page.waitForTimeout(600)
-await shot(page, '02-network.png')
+await shot(page, '02_network.png')
 await page.evaluate(() => window.__irpMap?.zoomIn())
 await page.waitForTimeout(600)
 
@@ -40,12 +40,12 @@ await selects.nth(1).selectOption('n4_4')
 await page.getByRole('button', { name: 'Calculate route' }).click()
 await page.waitForSelector('.stats-card.primary', { timeout: 20000 })
 await page.waitForTimeout(1500) // flyToBounds
-await shot(page, '03-fastest-route.png')
+await shot(page, '03_fastest_route.png')
 
 // 4. Alternatives comparison
 await page.getByRole('button', { name: 'Alternatives' }).click()
 await page.waitForTimeout(2500)
-await shot(page, '04-alternatives.png')
+await shot(page, '04_alternatives.png')
 
 // 5. Traffic congestion + recalculation
 await page.getByRole('button', { name: 'Simulate congestion' }).click()
@@ -53,7 +53,7 @@ await page.waitForTimeout(1200)
 await page.getByRole('button', { name: 'Recalculate' }).click()
 await page.waitForSelector('.stats-card.primary', { timeout: 20000 })
 await page.waitForTimeout(1500)
-await shot(page, '05-congestion-recalc.png')
+await shot(page, '05_congestion.png')
 await page.getByRole('button', { name: 'Recover all' }).click()
 await page.waitForTimeout(1000)
 
@@ -77,15 +77,15 @@ if (pt) {
   await page.waitForTimeout(600)
   const edgeInfo = await page.locator('.edge-info').textContent().catch(() => '')
   console.log('selected edge:', edgeInfo)
-  await shot(page, '06-edge-selected.png')
+  await shot(page, '06_road_selected.png')
   const closeBtn = page.getByRole('button', { name: 'Close road' })
   if (await closeBtn.count()) {
     await closeBtn.click()
     await page.waitForTimeout(1200)
-    await shot(page, '07-road-closed.png')
+    await shot(page, '07_road_closed.png')
     await page.getByRole('button', { name: 'Reopen' }).click()
     await page.waitForTimeout(1200)
-    await shot(page, '08-road-reopened.png')
+    await shot(page, '08_road_reopened.png')
   } else {
     console.log('WARN: edge not selected; skipping close/reopen shots')
   }
